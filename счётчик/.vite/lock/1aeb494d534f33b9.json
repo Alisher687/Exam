@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "C:/Users/Student/Desktop/test",
+  "configFile": null,
+  "mode": "development",
+  "pid": 11160,
+  "startTime": "win32:639316472366166313",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
